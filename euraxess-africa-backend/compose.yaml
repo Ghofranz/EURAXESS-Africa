@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:18
+    container_name: euraxess-postgres
+
+    environment:
+      POSTGRES_DB: euraxess_africa
+      POSTGRES_USER: euraxess
+      POSTGRES_PASSWORD: euraxess_dev_password
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - euraxess_postgres_data:/var/lib/postgresql
+
+volumes:
+  euraxess_postgres_data:
