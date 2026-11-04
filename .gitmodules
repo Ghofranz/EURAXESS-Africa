@@ -1,0 +1,3 @@
+[submodule "euraxess-africa-frontend"]
+	path = euraxess-africa-frontend
+	url = https://github.com/Ghofranz/EURAXESS-Africa-Frontend.git
